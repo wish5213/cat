@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://ddbcjfqbcwben"]
+
+[ext_resource type="Texture2D" uid="uid://cykxe87wjchdt" path="res://Image/maps/ChatGPT Image 2026年9月10日 下午02_23_40.png" id="1_8i800"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_4ttv2"]
+friction = 0.8
+
+[node name="catclimbing" type="StaticBody2D" unique_id=334340960]
+physics_material_override = SubResource("PhysicsMaterial_4ttv2")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=6484765]
+position = Vector2(536, 2256)
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("1_8i800")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=489710039]
+position = Vector2(432.00003, 2124)
+scale = Vector2(0.6, 0.6)
+polygon = PackedVector2Array(-586.66675, 120, 239.99994, 120, 506.66656, 293.3335, 933.3332, 293.3335, 933.3332, 240, 879.99994, 133.3335, 506.66656, 133.3335, 239.99994, -13.333252, 239.99994, -66.666504, -506.66675, -66.666504, -586.66675, 53.333496)

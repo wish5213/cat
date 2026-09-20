@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://wrtdy6vvg1pb"]
+
+[ext_resource type="Texture2D" uid="uid://234pxcwyeynf" path="res://Image/background.png" id="6_2pltu"]
+
+[node name="MainGame" type="Node2D" unique_id=1310712025]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=46040650]
+position = Vector2(542.75, 1176.7117)
+scale = Vector2(1.278429, 1.2784292)
+texture = ExtResource("6_2pltu")
