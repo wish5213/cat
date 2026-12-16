@@ -1,10 +1,67 @@
 [gd_scene format=3 uid="uid://wrtdy6vvg1pb"]
 
+[ext_resource type="Script" uid="uid://cniohv6kusv4q" path="res://main_game.gd" id="1_yx7mw"]
+[ext_resource type="Texture2D" uid="uid://2s6jgh3wo0b0" path="res://Image/left.png" id="3_ykeeq"]
+[ext_resource type="Texture2D" uid="uid://d3ul5aiv28ldm" path="res://Image/left_put.png" id="4_6bm6p"]
+[ext_resource type="Texture2D" uid="uid://rnlvvrpq5nre" path="res://Image/right.png" id="5_2pltu"]
 [ext_resource type="Texture2D" uid="uid://234pxcwyeynf" path="res://Image/background.png" id="6_2pltu"]
+[ext_resource type="Texture2D" uid="uid://168m4lanmjse" path="res://Image/right_put.png" id="6_f52ns"]
+[ext_resource type="Texture2D" uid="uid://bqxge6byj2n03" path="res://Image/down.png" id="7_mf81u"]
+[ext_resource type="Texture2D" uid="uid://cup8kqkwiioyk" path="res://Image/down_put.png" id="8_02kkc"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ykeeq"]
+size = Vector2(1088, 32)
 
 [node name="MainGame" type="Node2D" unique_id=1310712025]
+script = ExtResource("1_yx7mw")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=46040650]
+[node name="home" type="Sprite2D" parent="." unique_id=46040650]
 position = Vector2(542.75, 1176.7117)
 scale = Vector2(1.278429, 1.2784292)
 texture = ExtResource("6_2pltu")
+
+[node name="map" type="Node2D" parent="." unique_id=1028147327]
+
+[node name="spawncat" type="Marker2D" parent="." unique_id=1133452112]
+
+[node name="left" type="TextureButton" parent="." unique_id=427959335]
+offset_left = 24.0
+offset_top = 1000.0
+offset_right = 380.0
+offset_bottom = 1335.0
+scale = Vector2(0.6, 0.6)
+texture_normal = ExtResource("3_ykeeq")
+texture_pressed = ExtResource("4_6bm6p")
+
+[node name="right" type="TextureButton" parent="." unique_id=723963484]
+offset_left = 840.0
+offset_top = 1000.0
+offset_right = 1201.0
+offset_bottom = 1335.0
+scale = Vector2(0.6, 0.6)
+texture_normal = ExtResource("5_2pltu")
+texture_pressed = ExtResource("6_f52ns")
+
+[node name="down" type="TextureButton" parent="." unique_id=1267442856]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 440.00003
+offset_top = 2112.0
+offset_right = 805.0
+offset_bottom = 2448.0
+grow_horizontal = 2
+scale = Vector2(0.6, 0.6)
+size_flags_vertical = 4
+texture_normal = ExtResource("7_mf81u")
+texture_pressed = ExtResource("8_02kkc")
+
+[node name="deadzone" type="Area2D" parent="." unique_id=1530468899]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="deadzone" unique_id=653512879]
+position = Vector2(544, 2328)
+shape = SubResource("RectangleShape2D_ykeeq")
+
+[connection signal="pressed" from="left" to="." method="_on_left_pressed"]
+[connection signal="pressed" from="right" to="." method="_on_right_pressed"]
+[connection signal="pressed" from="down" to="." method="_on_down_pressed"]

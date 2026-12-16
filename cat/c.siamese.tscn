@@ -3,7 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://dtlp2iyf6ck11" path="res://Image/cat/c.siamese.png" id="1_fdvvs"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_hcucf"]
-friction = 0.6
+friction = 0.4
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_52fj1"]
 size = Vector2(213.33333, 826.6667)

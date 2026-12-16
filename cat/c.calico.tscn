@@ -3,7 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://1cdqilo3wgko" path="res://Image/cat/c.calico.png" id="1_xf3u2"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_hcucf"]
-friction = 0.6
+friction = 0.4
 
 [node name="cat" type="RigidBody2D" unique_id=1519044714]
 physics_material_override = SubResource("PhysicsMaterial_hcucf")

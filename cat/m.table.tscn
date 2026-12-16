@@ -9,11 +9,11 @@ friction = 0.8
 physics_material_override = SubResource("PhysicsMaterial_4ttv2")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=6484765]
-position = Vector2(536, 2256)
+position = Vector2(536, 2168)
 scale = Vector2(0.6, 0.6)
 texture = ExtResource("1_8i800")
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=489710039]
-position = Vector2(432.00003, 2124)
+position = Vector2(432.00003, 2040)
 scale = Vector2(0.6, 0.6)
 polygon = PackedVector2Array(-586.66675, 120, 239.99994, 120, 506.66656, 293.3335, 933.3332, 293.3335, 933.3332, 240, 879.99994, 133.3335, 506.66656, 133.3335, 239.99994, -13.333252, 239.99994, -66.666504, -506.66675, -66.666504, -586.66675, 53.333496)
