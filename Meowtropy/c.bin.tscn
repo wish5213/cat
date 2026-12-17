@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://dhfh0x7c3dwln"]
+
+[ext_resource type="Texture2D" uid="uid://ca2pxaf8jrkat" path="res://Image/cat/c.bin.png" id="1_bawqm"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_hcucf"]
+friction = 0.4
+
+[node name="cat" type="RigidBody2D" unique_id=1519044714]
+physics_material_override = SubResource("PhysicsMaterial_hcucf")
+center_of_mass_mode = 1
+center_of_mass = Vector2(0, 40)
+linear_damp = 1.0
+angular_damp = 2.0
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1115580859]
+scale = Vector2(0.35, 0.35)
+texture = ExtResource("1_bawqm")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1074910358]
+position = Vector2(8, -72)
+scale = Vector2(0.35, 0.35)
+polygon = PackedVector2Array(-205.71428, -159.99998, 160, -160, 159.99998, 114.28571, 0, 114.28571, 0, 571.4285, -205.71428, 571.4285)
+metadata/_edit_group_ = true

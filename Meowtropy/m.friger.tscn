@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://b7eeejsdxmiuq"]
+
+[ext_resource type="Texture2D" uid="uid://bi1xskun1ofo7" path="res://Image/maps/ChatGPT Image 2026年9月10日 下午02_45_36.png" id="1_7nrkd"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_4ttv2"]
+friction = 0.8
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_eh5xv"]
+size = Vector2(292, 444)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gbf1j"]
+size = Vector2(320, 602.6797)
+
+[node name="catclimbing" type="StaticBody2D" unique_id=334340960]
+physics_material_override = SubResource("PhysicsMaterial_4ttv2")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=6484765]
+position = Vector2(520, 2024)
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("1_7nrkd")
+
+[node name="LeftFriger" type="CollisionShape2D" parent="." unique_id=153844831]
+position = Vector2(310, 2110)
+shape = SubResource("RectangleShape2D_eh5xv")
+
+[node name="RightFriger" type="CollisionShape2D" parent="." unique_id=2026472144]
+position = Vector2(760, 2029.3398)
+shape = SubResource("RectangleShape2D_gbf1j")
